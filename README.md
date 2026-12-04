@@ -87,3 +87,22 @@ Learning Outcomes
 - User and Permission Management
 - Service and Log Management
 - Backup and Restore Operations
+
+## Latest Updates
+
+- Added automated system monitoring using Bash scripting.
+- Added CPU, memory, disk and uptime monitoring.
+- Added SSH service status checking.
+- Added automated dated backups of project files.
+- Added backup success and failure status.
+- Added system error log monitoring using journalctl.
+
+## Backup Automation
+
+Daily backup is scheduled at 10:00 PM using Cron.
+
+Backup location: `/backup`
+
+## Project Status
+
+Core Linux administration and monitoring tasks completed and tested on RHEL 8.10.
