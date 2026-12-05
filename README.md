@@ -1,4 +1,4 @@
-Linux Server Administration and Automated System Monitoring
+**Linux Server Administration and Automated System Monitoring**
 
 Project Overview
 
